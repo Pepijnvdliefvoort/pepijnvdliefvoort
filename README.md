@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=pepijnvdliefvoort)<br/>
 <!--![Pepijnvdliefvoort's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pepijnvdliefvoort&theme=cobalt&count_private=true&show_icons=true)
